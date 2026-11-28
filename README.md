@@ -1,6 +1,6 @@
 # Jacquard Labs Marketplace
 
-Jacquard Labs skill plugins for [Claude Code](https://claude.ai/code): a delivery discipline, independent judges, aggressive simplification, markdown review, voice workflows, and research skills.
+Jacquard Labs skill plugins for [Claude Code](https://claude.ai/code): an AI-native delivery flow, independent judges, aggressive simplification, markdown review, voice workflows, and research skills.
 
 [![Update plugin SHA pins](https://github.com/jacquardlabs/marketplace/actions/workflows/update-pins.yml/badge.svg)](https://github.com/jacquardlabs/marketplace/actions/workflows/update-pins.yml)
 
@@ -16,6 +16,7 @@ Then browse available plugins with `/plugin discover`, or install one directly w
 
 | Plugin | What it does | Install |
 |---|---|---|
+| [crucible](https://github.com/jacquardlabs/crucible) | An AI-native delivery flow: `/crucible:dispatch` points one worker at each of many items, `/crucible:inbox` lists everything waiting on you with the one action each needs, `/crucible:scope` cuts an initiative into deliverable-sized work, and `/crucible:tech-spike` tests a technical choice in a time box. Installs gauntlet and exorcist, which every build runs. | `/plugin install crucible@jacquardlabs-marketplace` |
 | [gauntlet](https://github.com/jacquardlabs/gauntlet) | Independent judges for pre-delivery artifacts: run a changeset or PR through eleven lanes — security, code, tests, architecture, infra, operability, dependencies, accessibility, frontend, UX, docs — each grading against a standard it owns and returning findings with anchors and grounds. It never approves, never fixes, never decides what ships. | `/plugin install gauntlet@jacquardlabs-marketplace` |
 | [exorcist](https://github.com/jacquardlabs/exorcist) | Aggressive simplification for LLM-generated code: a standing ward imported via CLAUDE.md, `/exorcist:exorcise` to audit a changeset against its stated intent and revert what does not belong, and `/exorcist:seance` to survey a whole repository — pattern contention, dead code, duplicated helpers, wrapper strata — into a register you approve before anything is applied. Scored in concepts removed, never lines. | `/plugin install exorcist@jacquardlabs-marketplace` |
 | [viva](https://github.com/jacquardlabs/viva) | Section-by-section markdown review: Claude presents, you drill every section, Claude defends and revises until it all holds up. | `/plugin install viva@jacquardlabs-marketplace` |

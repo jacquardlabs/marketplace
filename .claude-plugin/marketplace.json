@@ -1,12 +1,26 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "jacquardlabs-marketplace",
-  "description": "Jacquard Labs skill plugins for Claude Code — independent judges, aggressive simplification, markdown review, voice workflows, and research skills.",
+  "description": "Jacquard Labs skill plugins for Claude Code — an AI-native delivery flow, independent judges, aggressive simplification, markdown review, voice workflows, and research skills.",
   "owner": {
     "name": "Jacquard Labs",
     "url": "https://github.com/jacquardlabs"
   },
   "plugins": [
+    {
+      "name": "crucible",
+      "description": "A principal engineer's AI-native delivery flow. Dispatch many items to parallel workers, see what waits on you in one inbox, cut initiatives into deliverable-sized work, and test technical choices in time-boxed spikes. Review and simplification run through gauntlet and exorcist.",
+      "author": {
+        "name": "Jacquard Labs"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jacquardlabs/crucible.git",
+        "sha": "9986061bafd4db2f564fc019d298126abd98be38"
+      },
+      "homepage": "https://github.com/jacquardlabs/crucible"
+    },
     {
       "name": "viva",
       "description": "Section-by-section markdown review for Claude Code. Claude presents its work, you drill every section, Claude defends and revises — the document only passes when it all holds up.",
